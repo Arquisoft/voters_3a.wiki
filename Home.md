@@ -1,4 +1,2 @@
-Welcome to the voters_3a wiki!
+Welcome to the voters_3a2 Voters wiki!
 
-
-Soon we will rule the world! 
