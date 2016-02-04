@@ -22,6 +22,7 @@
 * Devolverá un JSON SI o NO. Si es SI, tb adjuntara el colegio electoral. 
 * En caso de error devolveremos un 404. 
 * Para simular URI se podría usar el RESTClient
+* Framework SpringBoot
 
 
 
