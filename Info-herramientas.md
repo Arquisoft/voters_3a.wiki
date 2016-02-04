@@ -1,9 +1,7 @@
 # Git
-git init
-
-git clone
-
-git 
+* git init
+* git clone
+* git 
 
 
 # Maven
