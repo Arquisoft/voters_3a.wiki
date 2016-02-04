@@ -1,4 +1,4 @@
-# 20016/02/04 Acta de reunion
+# 20016/02/04 Acta de reunión
 
 ## Lista de participantes
 
@@ -10,6 +10,8 @@
 # Acuerdos:
 
 ## Creador de actas:
-Amir es el creador de los actas.
+1. Amir es el creador de los actas.
+2. El uso de tildes en las actas es opcional. 
+
 
 
