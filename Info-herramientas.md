@@ -8,3 +8,6 @@ git
 
 mvn compile
 mvn test
+mvn site
+
+Para mas información buscar en el buscador.
