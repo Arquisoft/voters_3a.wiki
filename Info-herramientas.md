@@ -9,6 +9,7 @@
 * mvn test
 * mvn site
 
+localhost:8080
 
 ***
 
