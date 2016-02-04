@@ -2,14 +2,14 @@
 
 ## Lista de participantes
 
-* # Raul
-* # Carlos
-* # David
-* # Amir
+* Raul
+* Carlos
+* David
+* Amir
 
-## Acuerdos:
+# Acuerdos:
 
-# Creador de actas:
+## Creador de actas:
 Amir es el creador de los actas.
 
 
