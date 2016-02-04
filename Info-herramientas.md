@@ -13,4 +13,9 @@ localhost:8080
 
 ***
 
+
+Base de datos:
++ Asumir que ya esta hecha.
++ Columnas: nombre, email, nif, codce, password.
+
 > Para mas información buscar en el buscador.
