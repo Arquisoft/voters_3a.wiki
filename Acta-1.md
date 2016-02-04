@@ -2,10 +2,10 @@
 
 ## Lista de participantes
 
-# Raul
-# Carlos
-# David
-# Amir
+* # Raul
+* # Carlos
+* # David
+* # Amir
 
 ## Acuerdos:
 
