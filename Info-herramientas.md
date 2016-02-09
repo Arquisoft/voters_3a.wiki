@@ -1,3 +1,11 @@
+# Software
+- [Spring Tool Suite](https://spring.io/tools/sts/all)
+- [Maven](https://maven.apache.org/download.cgi)
+- [Git](https://git-scm.com/downloads)
+- [posh-git](https://github.com/dahlbyk/posh-git) (Colorea y autocompleta git en PowerShell)
+
+***
+
 # Git
 * git init
 * git clone
@@ -15,8 +23,7 @@ java -jar target/
 
 pom.xml
 ***
-http://spring.io/tools/sts
-***
+
 
 
 Base de datos:
