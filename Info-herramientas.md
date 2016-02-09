@@ -10,9 +10,12 @@
 * mvn site
 
 localhost:8080
+
 java -jar target/
 
 pom.xml
+***
+http://spring.io/tools/sts
 ***
 
 
