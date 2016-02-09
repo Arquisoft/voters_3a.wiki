@@ -10,7 +10,9 @@
 * mvn site
 
 localhost:8080
+java -jar target/
 
+pom.xml
 ***
 
 
