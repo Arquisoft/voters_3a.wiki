@@ -14,3 +14,5 @@
 * Usar el comprobador de reportes de estilo. 
 * Usar Detector de BUGS. 
 * Todo lo anterior esta en MAVEN SITES, el POM lo fuerza. (para la cobertura y el estilo)
+
+![Copia Pizzara clase](http://ultima-alianza.com/images/pizzara_ASW.PNG)
