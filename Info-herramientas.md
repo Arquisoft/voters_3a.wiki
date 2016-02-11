@@ -4,6 +4,7 @@
 - [Git](https://git-scm.com/downloads)
 - [posh-git](https://github.com/dahlbyk/posh-git) (Colorea y autocompleta git en PowerShell)
 - cURL o Extensión REST Client del navegador.
+- https://www.smore.com/clippy-js
 
 ***
 
