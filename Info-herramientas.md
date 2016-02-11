@@ -3,6 +3,7 @@
 - [Maven](https://maven.apache.org/download.cgi)
 - [Git](https://git-scm.com/downloads)
 - [posh-git](https://github.com/dahlbyk/posh-git) (Colorea y autocompleta git en PowerShell)
+- Findbugs
 
 ***
 
