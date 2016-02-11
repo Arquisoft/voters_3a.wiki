@@ -16,6 +16,7 @@
 * mvn test
 * mvn package
 * mvn site
+* mvn spring-boot:run
 
 ***
 pom.xml
