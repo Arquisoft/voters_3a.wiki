@@ -11,5 +11,6 @@
 
 * Comprobar coberturas para buscar código muerto.
 * Usar las herramientas de para BD con hybernate de springs vistas en el lab. <-- si no se hacen buenos tests no habrá cobertura. 
-* Comprobar los reportes de estilo. 
-* MAVEN SITES, el POM lo fuerza. (para la cobertura y el estilo)
+* Usar el comprobador de reportes de estilo. 
+* Usar Detector de BUGS. 
+* Todo lo anterior esta en MAVEN SITES, el POM lo fuerza. (para la cobertura y el estilo)
