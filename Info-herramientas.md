@@ -12,22 +12,15 @@
 * git 
 
 # Maven
-* mvn package
 * mvn compile
 * mvn test
+* mvn package
 * mvn site
 
-localhost:8080
+***
+pom.xml
 
 java -jar target/
 
-pom.xml
-***
+localhost:8080
 
-
-
-Base de datos:
-+ Asumir que ya esta hecha, HSQL
-+ Columnas: nombre, email, nif, codce, password.
-
-> Para mas información buscar en el buscador.
