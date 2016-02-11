@@ -26,3 +26,5 @@ localhost:8080
 
 Acceso a base de datos:
 springboot.data
+
+https://spring.io/guides/gs/accessing-data-jpa/
