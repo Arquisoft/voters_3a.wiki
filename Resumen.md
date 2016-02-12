@@ -76,3 +76,23 @@ DBManagement:
 - GetVoter  Interface  Invocación a Métodos Permite la solicitud la de información para el usuario.
 - GetVR  Port
 
+### Comportamiento
+Implementa un servicio web REST para gestionar las peticiones de información sobre los usuarios. La petición principal será una petición HTTP POST que se realizará a la dirección:
+
+`<URIServicioWeb>/user`
+
+Donde URIServicioWeb representa la URI en la que está desplegado el servicio Web. La petición POST contiene datos JSON con la siguiente estructura:
+
+`{"login": email, "password": password}`
+
+En caso de que la combinación (email, password) aparezca en la base de datos, la respuesta será `200 OK` con el cuerpo JSON de la forma:
+
+`{"Name": name, "NIF": NIF, "email": email, "PollingStationCode": code}`
+
+En caso de que la combinación (email, password) no aparezca, la respuesta será `404 Not found`.
+
+(Optional) Se puede implementar un interfaz HTML para que el servicio Web pueda también ser utilizado por personas a través de un navegador Web convencional.
+
+(Optional) El servicio Web puede ser extendido para permitir a los usuarios cambiar su password.
+
+DBManagement: Encapsula todos los accesos a la base de datos mediante Hibernate.
