@@ -16,5 +16,32 @@ Los usuarios deben poder acceder al sistema para comprobar que han sido dados de
 # 7. Ámbito del sistema y contexto
 Proceso: Voters: Se encarga de las comprobaciones de los votantes.
 
+### Diagrama contextual de negocio del sistema
 [VotingSystem]--queryInfo|updatePassword-->[VoterInfo]--getData|updatePassword-->[Database]
 
+### Diagrama de flujo de datos del sistema:
+[VoterInfo]<--queryInfo|updatePassword-->[Database]
+
+# 8. Escenarios de calidad
+VoterAccess, DBManagement, DBUpdate
+
+# 9. Vistas
+[]--GetVoteInfo|ChangePassword--[Voters]--getVoter|updatePasswd-->[Database]
+
+El módulo Voters permite al usuario entrar en sesión a través del servicio web GetVoterInfo para
+comprobar sus datos. Para ello Voters pide los datos al módulo DataBase a través de la interfaz
+GetVoter.
+
+Opcionalmente se puede implementar la interface ChangePassword que permite al usuario
+cambiar su clave, para ello el módulo Voters solicita al módulo DataBase el cambio de clave a
+través de la clase UpdatePasswd.
+
+### Interfaces / Puertos
+Voters:
+- GetVoterInfo  Interface.  Servicio Web.  Este servicio se invocará a través de una petición HTTP
+DataBase:
+- GetVoter  Interface.  Invocación a Método. Devuelve los datos de un votante.
+- UpdatePasswd  Interface.  Invocación a Método. Actualiza la clave del usuario en la base de datos.
+- UpdateDB  Interface.  Invocación a Método. Inserta en la base de datos...
+
+### Comportamiento
