@@ -45,3 +45,34 @@ DataBase:
 - UpdateDB  Interface.  Invocación a Método. Inserta en la base de datos...
 
 ### Comportamiento
+Componentes:
+- VoterAccess (GetVoterInfo, ChangePasswoerd)
+- DBManagement (GetVoter)
+
+### Elementos
+VoterAccess  Se accede a través de dos servicios web: GetVoterInfo, que permite al usuario acceder a sus datos en el sistema y (opcional) ChangePassword que permite al usuario cambiar su clave de acceso.
+
+DBManagement  Se accede a través de dos interfaces: GetVoter, que devuelve los datos de un votante en la base de datos y (opcional) UpdatePassword, para actualizar un cambio de clave en la base de datos.
+
+### Relaciones
+El Sistema de Voto invoca VoterAccess utilizando una llamada a un servicio web que es procesada por GetVoterInfo (enviado email/contraseña) y éste accede a los datos encapsulados en DBManagement mediante la interface GetVoter. Si la combinación email/contraseña es correcta se devuelve la información del usuario en formato JSON.
+
+(Opcional) El usuario (votante) accede a VoterAccess de forma manual al servicio web ChangePassword enviado usuario/password/newPasswod) y éste llama a la interface UpdatePassword para modificar la clave a través del componente DBManagement.
+
+### Interfaces / Puertos
+VoterAccess:
+- GetVoterInfo  Interface  Servicio Web  Permite el acceso a los datos de un votante mediante la combinación email/contraseña.
+- GetVI  Port  Hace la validación del usuario antes de pedir los datos.
+- ChangePassword  Interface  Servicio Web  Permite el cambio de clave a un votante mediante email/contraseña/nuevaContraseña.
+- ChangePass  Port  Hace la validación del usuario antes de solicitar el cambio de clave.
+- UpdatePassword  Interface (Requerida) Invocación a Métodos Solicita el cambio de clave para el usuario.
+- UpPssR  Port 
+- GetVoter  Interface (Requerida) Invocación a Métodos Solicita la información para el usuario
+- GetVR  Port
+
+DBManagement:
+- UpdatePassword  Interface  Invocación a Métodos Permite la solicitud de cambio de contraseña para el usuario.
+- UpPssR  Port 
+- GetVoter  Interface  Invocación a Métodos Permite la solicitud la de información para el usuario.
+- GetVR  Port
+
