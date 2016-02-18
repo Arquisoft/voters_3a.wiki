@@ -10,8 +10,13 @@
 
 # Git
 * git init
-* git clone
-* git 
+* git clone https://github.com/Arquisoft/voters_3a
+* git checkout TuRama
+* git merge master 
+* git merge TuRama
+* git pull
+* git push
+
 
 # Maven
 * mvn compile
@@ -31,3 +36,6 @@ Acceso a base de datos:
 springboot.data
 
 https://spring.io/guides/gs/accessing-data-jpa/
+
+
+
