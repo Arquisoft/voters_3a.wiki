@@ -2,7 +2,6 @@
 
 ## Lista de participantes
 
-* Raúl
 * Carlos
 * David
 * Amir
