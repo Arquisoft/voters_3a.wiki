@@ -17,6 +17,8 @@
 * git pull
 * git push
 
+Mirar el gitinspector
+
 
 # Maven
 * mvn compile
