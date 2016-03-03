@@ -29,3 +29,9 @@ Si alguien vota 2 veces hay que decidir que hacer. Ignorar uno, si vota electró
 
 ### Software:
 https://ap.visual-paradigm.com/school-of-computer-science--university-of-oviedo
+
+### Step by step
+1. Buscar stakeholders 
+2. Identificar RNF y RF
+3. Pasar RNF a atributos
+4. Convertir a escenarios MEDIBLES. 
