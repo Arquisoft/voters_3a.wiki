@@ -13,6 +13,8 @@ En el diseño debe tenerse en cuenta la seguridad, **aunque luego la implementac
 
 Si alguien vota 2 veces hay que decidir que hacer. Ignorar uno, si vota electrónico no salga en la lista de físico, poner un pc que controle quien voto electronicamente. 
 
+Voto y votante no estaran en su tabla. Debe haber un sistema de transaccion que garantice que un votante ha votado, ya que se puede caer a mitar de operacion... ¡savepoints y rollback!
+
 ### ENTREGA: El 17/3/16 ANTES de la clase: 
 ### Respetar el estilo dado por que se deben unificar con el otro grupo. 
 
