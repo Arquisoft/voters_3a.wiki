@@ -17,6 +17,8 @@ Voto y votante no estarán en su tabla. Debe haber un sistema de transacción qu
 
 No se entrega código, como mucho prototipos que NO se pueden usar para el sistema real. 
 
+Hay Votos en BLANCO y ANULADOS para los de recuento. Y solo blancos en el sistema de votación. 
+
 ### ENTREGA: El 17/3/16 ANTES de la clase: 
 ### Respetar el estilo dado por que se deben unificar con el otro grupo. 
 
